@@ -45,7 +45,7 @@ func Manifest() meta.Manifest {
 		ID:              PluginID,
 		Name:            "Cline 免费池（cline）",
 		DefaultChannels: []meta.DefaultChannel{{ID: PluginID, Name: "Cline", Config: map[string]any{}}},
-		Version:         "1.0.1",
+		Version:         "1.0.2",
 		Protocol:        meta.ProtocolRng{Min: 1, Max: 1},
 		Execution: meta.Execution{
 			Control:      plugin.ModeCall,
