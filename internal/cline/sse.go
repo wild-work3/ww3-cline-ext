@@ -216,7 +216,6 @@ type sseTool struct {
 	} `json:"function"`
 }
 
-
 // toUsage 转成协议用量；缓存命中只在 prompt_tokens_details 真下发时置 Reported。
 
 // usageOf 把上游原始 usage 对象转成协议用量（W3-34 统一口径）。
