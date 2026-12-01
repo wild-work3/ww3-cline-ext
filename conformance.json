@@ -1,7 +1,6 @@
 {
   "schema": 1,
   "id": "cline",
-  "kind": "channel",
   "model": "cline/mock-flash",
   "live_model": "cline/cline-free",
   "auth": {
