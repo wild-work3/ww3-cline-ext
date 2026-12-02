@@ -7,8 +7,8 @@ import (
 	"io"
 	"strings"
 
-	"wild-work3/cline-ext/internal/protocol/chat"
-	"wild-work3/cline-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/chat"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 // Emitter 是流式事件出口（与 plugin.Emit 同形）。

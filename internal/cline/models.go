@@ -7,7 +7,7 @@ import (
 	"sort"
 	"strings"
 
-	"wild-work3/cline-ext/internal/protocol/meta"
+	"github.com/wild-work3/ww3-protocol/meta"
 )
 
 // ---------------------------------------------------------------------------

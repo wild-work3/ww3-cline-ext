@@ -26,9 +26,9 @@ import (
 
 	"wild-work3/cline-ext/internal/channel"
 	"wild-work3/cline-ext/internal/cline"
-	"wild-work3/cline-ext/internal/protocol/chat"
-	"wild-work3/cline-ext/internal/protocol/cli"
-	"wild-work3/cline-ext/internal/protocol/plugin"
+	"github.com/wild-work3/ww3-protocol/chat"
+	"github.com/wild-work3/ww3-protocol/cli"
+	"github.com/wild-work3/ww3-protocol/plugin"
 )
 
 // dataDirGlobal 是本次进程解析出的数据目录（便利命令要显式传给子进程）。

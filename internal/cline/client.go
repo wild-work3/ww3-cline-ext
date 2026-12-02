@@ -16,7 +16,7 @@ import (
 	"sync"
 	"time"
 
-	"wild-work3/cline-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 // Client 是 api.cline.bot 的协议客户端。

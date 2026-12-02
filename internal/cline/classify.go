@@ -8,7 +8,7 @@ import (
 	"regexp"
 	"strings"
 
-	"wild-work3/cline-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 // Error 是渠道层的结构化错误。

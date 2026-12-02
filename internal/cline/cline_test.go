@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"wild-work3/cline-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 func TestClassify(t *testing.T) {

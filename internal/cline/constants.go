@@ -28,7 +28,7 @@ import (
 	"strings"
 	"time"
 
-	"wild-work3/cline-ext/internal/protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/errkind"
 )
 
 // ChannelName 是渠道名（＝插件 ID＝模型命名空间前缀）。

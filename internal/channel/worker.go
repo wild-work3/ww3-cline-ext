@@ -8,10 +8,10 @@ import (
 	"time"
 
 	"wild-work3/cline-ext/internal/cline"
-	"wild-work3/cline-ext/internal/protocol/chat"
-	"wild-work3/cline-ext/internal/protocol/errkind"
-	"wild-work3/cline-ext/internal/protocol/plugin"
-	"wild-work3/cline-ext/internal/protocol/stat"
+	"github.com/wild-work3/ww3-protocol/chat"
+	"github.com/wild-work3/ww3-protocol/errkind"
+	"github.com/wild-work3/ww3-protocol/plugin"
+	"github.com/wild-work3/ww3-protocol/stat"
 )
 
 // generate 实现 chat.generate 流式对话。
