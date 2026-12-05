@@ -5,7 +5,7 @@
 //
 // 与旧版 wild-work 的差异（移植取舍，均为本仓库契约要求）：
 //   - 认证是 **API Key 表单**（`sk_` + 64 hex），不走 WorkOS device-code OAuth；
-//     Key 不轮换 ⇒ 没有 refreshToken、没有保活/签到（故**没有** accounts.checkin）。
+//     Key 不轮换 ⇒ 没有 refreshToken、没有保活/签到（故**没有** rewards.claim）。
 //   - auth.begin/finish 直接校验并落盘凭据，auth.status 立即返回成功（表单一次性流程）。
 //   - 不做地区限制改道（旧版 backuplink.Replay）：只单出口直连，地区拒绝按 Passthrough 透传。
 //   - 不做模型级 cap 冷却表：模型面零本地假设，模型维度统计交给 core。
@@ -45,7 +45,7 @@ func Manifest() meta.Manifest {
 		ID:              PluginID,
 		Name:            "Cline 免费池（cline）",
 		DefaultChannels: []meta.DefaultChannel{{ID: PluginID, Name: "Cline", Config: map[string]any{}}},
-		Version:         "1.0.2",
+		Version:         "1.0.3",
 		Protocol:        meta.ProtocolRng{Min: 1, Max: 1},
 		Execution: meta.Execution{
 			Control:      plugin.ModeCall,
